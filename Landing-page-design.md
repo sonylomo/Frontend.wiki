@@ -1,0 +1,1 @@
+[Figma Landing page design](https://www.figma.com/file/uDe6yuBw961ISTg6gYL9AO/CodeTrops-Feed-pages?node-id=6%3A192)
